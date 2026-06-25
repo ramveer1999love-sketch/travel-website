@@ -1,0 +1,13 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,sans-serif;background:#f5f7fa}
+nav{display:flex;justify-content:space-between;padding:16px 40px;background:#003b5c;color:#fff;position:sticky;top:0}
+nav a{color:#fff;text-decoration:none;margin:0 10px}
+.hero{height:80vh;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1504457047772-27faf1c00561?q=80&w=1600') center/cover;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero h1{font-size:56px;margin:0}
+.btn{background:#00a884;color:white;padding:14px 22px;border-radius:8px;text-decoration:none}
+.container{max-width:1200px;margin:auto;padding:40px 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:white;border-radius:12px;padding:20px;box-shadow:0 4px 16px rgba(0,0,0,.1)}
+footer{background:#003b5c;color:#fff;text-align:center;padding:20px}
+input,textarea,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px}
+button{background:#003b5c;color:#fff;border:none;padding:12px 20px;border-radius:6px}
